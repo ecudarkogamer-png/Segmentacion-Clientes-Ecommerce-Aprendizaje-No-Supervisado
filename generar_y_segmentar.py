@@ -25,6 +25,7 @@ from typing import Any, Dict, List
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
 import numpy as np
 import pandas as pd
 import seaborn as sns
@@ -259,17 +260,19 @@ def ejecutar_eda(df: pd.DataFrame) -> tuple[pd.DataFrame, Dict[str, Any]]:
     g = sns.pairplot(
         df_pair,
         diag_kind="kde",
-        height=1.45,
+        height=1.55,
         aspect=1.0,
-        plot_kws={"alpha": 0.48, "s": 13, "color": "#1D4ED8", "edgecolor": "none"},
-        diag_kws={"color": "#1E3A8A", "fill": True, "alpha": 0.35, "linewidth": 1.2},
+        plot_kws={"alpha": 0.48, "s": 14, "color": "#1D4ED8", "edgecolor": "none"},
+        diag_kws={"color": "#1E3A8A", "fill": True, "alpha": 0.35, "linewidth": 1.3},
     )
     for ax in g.axes.flatten():
-        ax.tick_params(labelsize=6.8)
-        ax.xaxis.label.set_size(8.0)
-        ax.yaxis.label.set_size(8.0)
-    g.fig.suptitle("Matriz de dispersión (Pair Plot) de las 9 variables de comportamiento de clientes", y=1.01, fontsize=12.5, fontweight="bold")
-    g.fig.savefig(FIG_DIR / "fig_01_pairplot.png", dpi=230, bbox_inches="tight")
+        ax.xaxis.set_major_locator(MaxNLocator(3))
+        ax.yaxis.set_major_locator(MaxNLocator(3))
+        ax.tick_params(labelsize=8.0)
+        ax.xaxis.label.set_size(9.5)
+        ax.yaxis.label.set_size(9.5)
+    g.fig.suptitle("Matriz de dispersión (Pair Plot) de las 9 variables de comportamiento de clientes", y=1.01, fontsize=13.0, fontweight="bold")
+    g.fig.savefig(FIG_DIR / "fig_01_pairplot.png", dpi=250, bbox_inches="tight")
     plt.close(g.fig)
 
     # Paso 3: Estadísticas descriptivas y disparidad de escalas/varianzas
