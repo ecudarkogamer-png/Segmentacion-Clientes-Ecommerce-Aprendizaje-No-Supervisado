@@ -1,0 +1,580 @@
+{
+  "eda": {
+    "n_registros": 500,
+    "total_valores_winsorizados": 5,
+    "outliers_por_variable": {
+      "frecuencia_compras_mes": {
+        "iqr_15_count": 0,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 0,
+        "p01": 0.5,
+        "p99": 17.504,
+        "winsorizados": 0,
+        "min_orig": 0.5,
+        "max_orig": 19.8,
+        "min_trat": 0.5,
+        "max_trat": 19.8
+      },
+      "ticket_promedio_usd": {
+        "iqr_15_count": 12,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 0,
+        "p01": 12.827,
+        "p99": 467.0,
+        "winsorizados": 0,
+        "min_orig": 5.0,
+        "max_orig": 500.0,
+        "min_trat": 5.0,
+        "max_trat": 500.0
+      },
+      "dias_desde_ultima_compra": {
+        "iqr_15_count": 103,
+        "iqr_30_count": 51,
+        "zscore_gt3_count": 0,
+        "p01": 1.0,
+        "p99": 348.07,
+        "winsorizados": 0,
+        "min_orig": 1.0,
+        "max_orig": 365.0,
+        "min_trat": 1.0,
+        "max_trat": 365.0
+      },
+      "num_categorias_distintas": {
+        "iqr_15_count": 0,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 0,
+        "p01": 1.0,
+        "p99": 15.0,
+        "winsorizados": 0,
+        "min_orig": 1.0,
+        "max_orig": 15.0,
+        "min_trat": 1.0,
+        "max_trat": 15.0
+      },
+      "porcentaje_compras_con_descuento": {
+        "iqr_15_count": 0,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 0,
+        "p01": 0.0,
+        "p99": 0.983,
+        "winsorizados": 0,
+        "min_orig": 0.0,
+        "max_orig": 1.0,
+        "min_trat": 0.0,
+        "max_trat": 1.0
+      },
+      "num_devoluciones_año": {
+        "iqr_15_count": 27,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 8,
+        "p01": 0.0,
+        "p99": 9.01,
+        "winsorizados": 5,
+        "min_orig": 0.0,
+        "max_orig": 10.0,
+        "min_trat": 0.0,
+        "max_trat": 9.0
+      },
+      "horas_navegacion_semana": {
+        "iqr_15_count": 0,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 0,
+        "p01": 0.5,
+        "p99": 27.608,
+        "winsorizados": 0,
+        "min_orig": 0.5,
+        "max_orig": 29.6,
+        "min_trat": 0.5,
+        "max_trat": 29.6
+      },
+      "num_reviews_escritos": {
+        "iqr_15_count": 13,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 0,
+        "p01": 0.0,
+        "p99": 49.0,
+        "winsorizados": 0,
+        "min_orig": 0.0,
+        "max_orig": 50.0,
+        "min_trat": 0.0,
+        "max_trat": 50.0
+      },
+      "tasa_abandono_carrito": {
+        "iqr_15_count": 0,
+        "iqr_30_count": 0,
+        "zscore_gt3_count": 0,
+        "p01": 0.008,
+        "p99": 0.994,
+        "winsorizados": 0,
+        "min_orig": 0.0,
+        "max_orig": 1.0,
+        "min_trat": 0.0,
+        "max_trat": 1.0
+      }
+    },
+    "estadisticas_escalas": {
+      "frecuencia_compras_mes": {
+        "media": 6.578,
+        "std": 5.082,
+        "varianza": 25.8284,
+        "min": 0.5,
+        "p50": 5.09,
+        "max": 19.8,
+        "rango": 19.3
+      },
+      "ticket_promedio_usd": {
+        "media": 168.046,
+        "std": 113.258,
+        "varianza": 12827.3745,
+        "min": 5.0,
+        "p50": 131.365,
+        "max": 500.0,
+        "rango": 495.0
+      },
+      "dias_desde_ultima_compra": {
+        "media": 87.634,
+        "std": 97.209,
+        "varianza": 9449.5992,
+        "min": 1.0,
+        "p50": 46.5,
+        "max": 365.0,
+        "rango": 364.0
+      },
+      "num_categorias_distintas": {
+        "media": 6.554,
+        "std": 3.948,
+        "varianza": 15.5863,
+        "min": 1.0,
+        "p50": 6.0,
+        "max": 15.0,
+        "rango": 14.0
+      },
+      "porcentaje_compras_con_descuento": {
+        "media": 0.414,
+        "std": 0.289,
+        "varianza": 0.0836,
+        "min": 0.0,
+        "p50": 0.335,
+        "max": 1.0,
+        "rango": 1.0
+      },
+      "num_devoluciones_año": {
+        "media": 2.468,
+        "std": 2.079,
+        "varianza": 4.3216,
+        "min": 0.0,
+        "p50": 2.0,
+        "max": 9.0,
+        "rango": 9.0
+      },
+      "horas_navegacion_semana": {
+        "media": 12.11,
+        "std": 7.627,
+        "varianza": 58.1704,
+        "min": 0.5,
+        "p50": 11.35,
+        "max": 29.6,
+        "rango": 29.1
+      },
+      "num_reviews_escritos": {
+        "media": 14.99,
+        "std": 13.397,
+        "varianza": 179.4929,
+        "min": 0.0,
+        "p50": 10.5,
+        "max": 50.0,
+        "rango": 50.0
+      },
+      "tasa_abandono_carrito": {
+        "media": 0.484,
+        "std": 0.291,
+        "varianza": 0.0844,
+        "min": 0.0,
+        "p50": 0.467,
+        "max": 1.0,
+        "rango": 1.0
+      }
+    },
+    "top_pares_correlacionados": [
+      {
+        "var1": "frecuencia_compras_mes",
+        "var2": "num_reviews_escritos",
+        "r": 0.8167
+      },
+      {
+        "var1": "num_categorias_distintas",
+        "var2": "num_reviews_escritos",
+        "r": 0.7803
+      },
+      {
+        "var1": "num_categorias_distintas",
+        "var2": "tasa_abandono_carrito",
+        "r": -0.7615
+      },
+      {
+        "var1": "frecuencia_compras_mes",
+        "var2": "num_categorias_distintas",
+        "r": 0.7614
+      },
+      {
+        "var1": "frecuencia_compras_mes",
+        "var2": "tasa_abandono_carrito",
+        "r": -0.7507
+      },
+      {
+        "var1": "frecuencia_compras_mes",
+        "var2": "ticket_promedio_usd",
+        "r": 0.7484
+      }
+    ]
+  },
+  "clustering": {
+    "kmeans_barrido": {
+      "ks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "inercias": [
+        2562.06,
+        1654.22,
+        962.51,
+        903.29,
+        829.18,
+        801.09,
+        775.68,
+        757.91,
+        734.85,
+        705.65,
+        690.33
+      ],
+      "silhouettes": [
+        0.4261,
+        0.4431,
+        0.5272,
+        0.4492,
+        0.4471,
+        0.3502,
+        0.2366,
+        0.1526,
+        0.1519,
+        0.2332,
+        0.1382
+      ],
+      "k_optimo": 4
+    },
+    "comparacion_estandarizacion": {
+      "silhouette_estandarizado": 0.5272,
+      "silhouette_sin_escalar_espacio_bruto": 0.4705,
+      "silhouette_sin_escalar_espacio_estandarizado": 0.2712,
+      "ari_estandarizado_vs_sin_escalar": 0.567,
+      "inercia_estandarizado": 962.51,
+      "inercia_sin_escalar": 1695846.54,
+      "contribucion_varianza_bruta_pct": {
+        "frecuencia_compras_mes": 0.11448,
+        "ticket_promedio_usd": 56.85757,
+        "dias_desde_ultima_compra": 41.88552,
+        "num_categorias_distintas": 0.06909,
+        "porcentaje_compras_con_descuento": 0.00037,
+        "num_devoluciones_año": 0.01916,
+        "horas_navegacion_semana": 0.25784,
+        "num_reviews_escritos": 0.79561,
+        "tasa_abandono_carrito": 0.00037
+      }
+    },
+    "pca_2d": {
+      "var_pc1_pct": 56.0,
+      "var_pc2_pct": 22.68,
+      "var_total_pct": 78.68,
+      "var_perdida_pct": 21.32
+    },
+    "dbscan": {
+      "kdist_quantiles_k8": {
+        "p85": 1.261,
+        "p90": 1.325,
+        "p95": 1.476,
+        "p98": 1.707
+      },
+      "combinaciones": [
+        {
+          "eps": 1.1,
+          "min_samples": 10,
+          "n_clusters": 4,
+          "n_ruido": 51,
+          "pct_ruido": 10.2,
+          "silhouette_sin_ruido": 0.5687,
+          "ari_vs_kmeans_total": 0.8515,
+          "ari_vs_kmeans_sin_ruido": 1.0
+        },
+        {
+          "eps": 1.35,
+          "min_samples": 8,
+          "n_clusters": 4,
+          "n_ruido": 11,
+          "pct_ruido": 2.2,
+          "silhouette_sin_ruido": 0.5507,
+          "ari_vs_kmeans_total": 0.9705,
+          "ari_vs_kmeans_sin_ruido": 1.0
+        },
+        {
+          "eps": 1.55,
+          "min_samples": 10,
+          "n_clusters": 4,
+          "n_ruido": 10,
+          "pct_ruido": 2.0,
+          "silhouette_sin_ruido": 0.55,
+          "ari_vs_kmeans_total": 0.9732,
+          "ari_vs_kmeans_sin_ruido": 1.0
+        },
+        {
+          "eps": 1.85,
+          "min_samples": 8,
+          "n_clusters": 2,
+          "n_ruido": 10,
+          "pct_ruido": 2.0,
+          "silhouette_sin_ruido": 0.3208,
+          "ari_vs_kmeans_total": 0.2845,
+          "ari_vs_kmeans_sin_ruido": 0.2892
+        }
+      ],
+      "mejor_config": {
+        "eps": 1.35,
+        "min_samples": 8,
+        "n_clusters": 4,
+        "n_ruido": 11,
+        "pct_ruido": 2.2,
+        "silhouette_sin_ruido": 0.5507,
+        "ari_vs_kmeans_total": 0.9705,
+        "ari_vs_kmeans_sin_ruido": 1.0
+      },
+      "crosstab_kmeans_vs_dbscan": {
+        "-1": {
+          "0": 3,
+          "1": 1,
+          "2": 4,
+          "3": 3
+        },
+        "0": {
+          "0": 117,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "1": {
+          "0": 0,
+          "1": 0,
+          "2": 130,
+          "3": 0
+        },
+        "2": {
+          "0": 0,
+          "1": 138,
+          "2": 0,
+          "3": 0
+        },
+        "3": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 104
+        }
+      },
+      "anomalias_destacadas": [
+        {
+          "tipo": "Posible fraude devoluciones",
+          "idx": 64,
+          "cliente_id": "CLI_0065",
+          "cluster_kmeans_asignado": 3,
+          "frecuencia_compras_mes": 19.3,
+          "ticket_promedio_usd": 488.0,
+          "dias_desde_ultima_compra": 355,
+          "num_categorias_distintas": 1,
+          "porcentaje_compras_con_descuento": 0.96,
+          "num_devoluciones_año": 9,
+          "horas_navegacion_semana": 0.7,
+          "num_reviews_escritos": 0,
+          "tasa_abandono_carrito": 0.98
+        },
+        {
+          "tipo": "Posible bot / scraper",
+          "idx": 51,
+          "cliente_id": "CLI_0052",
+          "cluster_kmeans_asignado": 3,
+          "frecuencia_compras_mes": 0.6,
+          "ticket_promedio_usd": 295.0,
+          "dias_desde_ultima_compra": 340,
+          "num_categorias_distintas": 15,
+          "porcentaje_compras_con_descuento": 0.08,
+          "num_devoluciones_año": 0,
+          "horas_navegacion_semana": 28.8,
+          "num_reviews_escritos": 0,
+          "tasa_abandono_carrito": 0.97
+        }
+      ],
+      "top_anomalias": [
+        {
+          "cliente_id": "CLI_0065",
+          "cluster": 3,
+          "dist_centroide_std": 6.33,
+          "frecuencia_compras_mes": 19.3,
+          "ticket_promedio_usd": 488.0,
+          "dias_desde_ultima_compra": 355,
+          "num_categorias_distintas": 1,
+          "porcentaje_compras_con_descuento": 0.96,
+          "num_devoluciones_año": 9,
+          "horas_navegacion_semana": 0.7,
+          "num_reviews_escritos": 0,
+          "tasa_abandono_carrito": 0.98
+        },
+        {
+          "cliente_id": "CLI_0426",
+          "cluster": 2,
+          "dist_centroide_std": 5.674,
+          "frecuencia_compras_mes": 18.9,
+          "ticket_promedio_usd": 14.0,
+          "dias_desde_ultima_compra": 4,
+          "num_categorias_distintas": 15,
+          "porcentaje_compras_con_descuento": 0.97,
+          "num_devoluciones_año": 9,
+          "horas_navegacion_semana": 29.2,
+          "num_reviews_escritos": 49,
+          "tasa_abandono_carrito": 0.94
+        },
+        {
+          "cliente_id": "CLI_0088",
+          "cluster": 3,
+          "dist_centroide_std": 5.565,
+          "frecuencia_compras_mes": 17.5,
+          "ticket_promedio_usd": 24.0,
+          "dias_desde_ultima_compra": 290,
+          "num_categorias_distintas": 1,
+          "porcentaje_compras_con_descuento": 0.07,
+          "num_devoluciones_año": 9,
+          "horas_navegacion_semana": 2.1,
+          "num_reviews_escritos": 43,
+          "tasa_abandono_carrito": 0.88
+        },
+        {
+          "cliente_id": "CLI_0060",
+          "cluster": 2,
+          "dist_centroide_std": 5.4,
+          "frecuencia_compras_mes": 2.0,
+          "ticket_promedio_usd": 435.0,
+          "dias_desde_ultima_compra": 15,
+          "num_categorias_distintas": 1,
+          "porcentaje_compras_con_descuento": 0.08,
+          "num_devoluciones_año": 9,
+          "horas_navegacion_semana": 27.1,
+          "num_reviews_escritos": 47,
+          "tasa_abandono_carrito": 0.87
+        },
+        {
+          "cliente_id": "CLI_0052",
+          "cluster": 3,
+          "dist_centroide_std": 5.273,
+          "frecuencia_compras_mes": 0.6,
+          "ticket_promedio_usd": 295.0,
+          "dias_desde_ultima_compra": 340,
+          "num_categorias_distintas": 15,
+          "porcentaje_compras_con_descuento": 0.08,
+          "num_devoluciones_año": 0,
+          "horas_navegacion_semana": 28.8,
+          "num_reviews_escritos": 0,
+          "tasa_abandono_carrito": 0.97
+        },
+        {
+          "cliente_id": "CLI_0215",
+          "cluster": 2,
+          "dist_centroide_std": 4.851,
+          "frecuencia_compras_mes": 16.5,
+          "ticket_promedio_usd": 445.0,
+          "dias_desde_ultima_compra": 230,
+          "num_categorias_distintas": 2,
+          "porcentaje_compras_con_descuento": 0.86,
+          "num_devoluciones_año": 9,
+          "horas_navegacion_semana": 25.4,
+          "num_reviews_escritos": 1,
+          "tasa_abandono_carrito": 0.9
+        }
+      ]
+    },
+    "segmentos_kmeans": {
+      "0": {
+        "nombre": "C0: Leal Premium",
+        "n_clientes": 120,
+        "pct_clientes": 24.0,
+        "medias": {
+          "frecuencia_compras_mes": 13.95,
+          "ticket_promedio_usd": 337.97,
+          "dias_desde_ultima_compra": 23.84,
+          "num_categorias_distintas": 11.93,
+          "porcentaje_compras_con_descuento": 0.12,
+          "num_devoluciones_año": 0.87,
+          "horas_navegacion_semana": 16.11,
+          "num_reviews_escritos": 35.27,
+          "tasa_abandono_carrito": 0.14
+        },
+        "anomalias_dbscan_en_cluster": 3
+      },
+      "1": {
+        "nombre": "C1: Regular Cotidiano",
+        "n_clientes": 139,
+        "pct_clientes": 27.8,
+        "medias": {
+          "frecuencia_compras_mes": 6.75,
+          "ticket_promedio_usd": 125.24,
+          "dias_desde_ultima_compra": 42.8,
+          "num_categorias_distintas": 6.95,
+          "porcentaje_compras_con_descuento": 0.32,
+          "num_devoluciones_año": 1.56,
+          "horas_navegacion_semana": 7.71,
+          "num_reviews_escritos": 13.77,
+          "tasa_abandono_carrito": 0.3
+        },
+        "anomalias_dbscan_en_cluster": 1
+      },
+      "2": {
+        "nombre": "C2: Cazador de Ofertas",
+        "n_clientes": 134,
+        "pct_clientes": 26.8,
+        "medias": {
+          "frecuencia_compras_mes": 3.6,
+          "ticket_promedio_usd": 111.64,
+          "dias_desde_ultima_compra": 52.97,
+          "num_categorias_distintas": 4.66,
+          "porcentaje_compras_con_descuento": 0.82,
+          "num_devoluciones_año": 5.06,
+          "horas_navegacion_semana": 20.45,
+          "num_reviews_escritos": 7.64,
+          "tasa_abandono_carrito": 0.73
+        },
+        "anomalias_dbscan_en_cluster": 4
+      },
+      "3": {
+        "nombre": "C3: Inactivo / En Riesgo",
+        "n_clientes": 107,
+        "pct_clientes": 21.4,
+        "medias": {
+          "frecuencia_compras_mes": 1.82,
+          "ticket_promedio_usd": 103.71,
+          "dias_desde_ultima_compra": 260.83,
+          "num_categorias_distintas": 2.38,
+          "porcentaje_compras_con_descuento": 0.36,
+          "num_devoluciones_año": 2.2,
+          "horas_navegacion_semana": 2.9,
+          "num_reviews_escritos": 3.04,
+          "tasa_abandono_carrito": 0.8
+        },
+        "anomalias_dbscan_en_cluster": 3
+      }
+    }
+  }
+}
