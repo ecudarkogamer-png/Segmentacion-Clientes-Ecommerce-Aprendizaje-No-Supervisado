@@ -2,6 +2,8 @@
 
 [![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ecudarkogamer-png/Segmentacion-Clientes-Ecommerce-Aprendizaje-No-Supervisado/blob/main/Tarea_No_Supervisado_Clientes_Ecommerce.ipynb)
 
+- **Video demostrativo (pantalla + cámara en vivo):** [Ver / descargar Video_Demostrativo_Aprendizaje_No_Supervisado.mp4](https://github.com/ecudarkogamer-png/Segmentacion-Clientes-Ecommerce-Aprendizaje-No-Supervisado/blob/main/video/Video_Demostrativo_Aprendizaje_No_Supervisado.mp4)
+
 - **Estudiante:** Olmer Mateo Armijos Coronel (Cód. 7604)
 - **Institución:** Escuela Superior Politécnica de Chimborazo (ESPOCH) · Carrera de Software (7mo Semestre)
 - **Asignatura:** Base de Conocimiento · **Docente:** Ing. Isaac Torres
@@ -34,6 +36,7 @@ Flujo completo de **aprendizaje no supervisado** para una plataforma de comercio
 - `generar_y_segmentar.py`: Script Python reproducible que genera el dataset, ejecuta todo el análisis, produce las 6 figuras en alta resolución y exporta `resultados_experimentos.json`.
 - `dataset_clientes_ecommerce.csv`: Dataset original de 500 clientes y 10 columnas (`cliente_id` + 9 variables obligatorias).
 - `figuras/`: Las 6 visualizaciones requeridas (`fig_01_pairplot.png` a `fig_06_pca_dbscan.png`).
+- `video/Video_Demostrativo_Aprendizaje_No_Supervisado.mp4`: Video demostrativo sincronizado con cámara y ejecución en vivo del notebook.
 - `requirements.txt`: Dependencias mínimas (`numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`).
 
 ## Ejecución rápida
